@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Category - Ikra Library</title>
+    <link rel="stylesheet" href="css/category.css">
+</head>
+<body>
+    <header class="category-header">
+        <div class="header-top">
+            <div class="logo">
+                <h1>Ikra</h1>
+            </div>
+            <button class="back-btn" onclick="goBack()">← Back to Dashboard</button>
+        </div>
+    </header>
+
+    <!-- Category hero: library cover + category image -->
+    <section class="category-hero">
+        <div class="category-hero-left">
+            <img class="library-cover" src="images/library_cover.jpg" alt="Library cover">
+        </div>
+        <div class="category-hero-right">
+            <img id="category-hero-img" src="images/bangla.jpg" alt="Category image">
+        </div>
+    </section>
+
+    <div class="category-container">
+        <h1 id="category-title">Category Books</h1>
+
+        <div class="books-grid" id="books-grid">
+            <!-- Books will be populated by JavaScript -->
+        </div>
+    </div>
+
+        <!-- PDF Viewer Modal -->
+        <div id="pdf-modal" class="pdf-modal" aria-hidden="true">
+            <div class="pdf-modal-content">
+                <button class="pdf-close" onclick="closePdfViewer()" aria-label="Close PDF viewer">✕</button>
+                <iframe id="pdf-frame" src="" frameborder="0" title="PDF Viewer"></iframe>
+            </div>
+        </div>
+
+    <div class="footer">
+        <p>&copy; 2025 Ikra Digital Library | Increase your knowledge with us</p>
+    </div>
+
+    <script src="js/category.js"></script>
+</body>
+</html>

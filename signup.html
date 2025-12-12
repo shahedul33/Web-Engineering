@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account - Ikra Library</title>
+    <link rel="stylesheet" href="css/signup.css">
+</head>
+<body>
+
+    <div class="signup-container">
+        <div class="signup-box">
+            <div class="header">
+                <h2>Create Account</h2>
+                <p>Join Ikra Library today</p>
+            </div>
+            <hr>
+
+            <form onsubmit="return handleSignup(event)">
+                <div class="input-group">
+                    <label for="fname">First Name *</label>
+                    <input type="text" name="fname" id="fname" placeholder="First name" required>
+                    <span class="error" id="errorFname"></span>
+
+                    <label for="lname">Last Name *</label>
+                    <input type="text" name="lname" id="lname" placeholder="Last name" required>
+                    <span class="error" id="errorLname"></span>
+
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    <span class="error" id="errorEmail"></span>
+
+                    <label for="contact">Phone Number *</label>
+                    <input type="tel" name="contact" id="contact" placeholder="10-11 digit phone number" required>
+                    <span class="error" id="errorContact"></span>
+
+                    <label for="pass">Password *</label>
+                    <input type="password" name="pass" id="pass" placeholder="Min 8 chars, 1 uppercase, 1 number" required>
+                    <span class="error" id="errorPass"></span>
+
+                    <label for="dob">Date of Birth</label>
+                    <input type="date" name="dob" id="dob">
+
+                    <label for="gender">Gender *</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="gender" id="female" value="Female" required>
+                            Female
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="gender" id="male" value="Male" required>
+                            Male
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="gender" id="other" value="Other" required>
+                            Other
+                        </label>
+                    </div>
+                    <span class="error" id="errorGender"></span>
+                </div>
+
+                <div class="btn-container">
+                    <button type="submit" class="signup-btn">Create Account</button>
+                    <a href="login.html" class="login-link">Already have an account? Log In</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/signup-validation.js"></script>
+</body>
+</html>

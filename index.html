@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Ikra Digital Library</title>
+    <link rel="stylesheet" href="css/homepage.css">
+</head>
+<body>
+    <header>
+        <div class="nav">
+            <div class="logo">
+                <h1><i>Ikra</i></h1>
+            </div>
+
+            <div class="links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+
+            <div class="language-toggle">
+                <input type="radio" name="lang" id="bn" checked value="bn">
+                <label for="bn">BN</label>
+                <input type="radio" name="lang" id="en" value="en">
+                <label for="en">EN</label>
+                <span class="slider"></span>
+            </div>
+        </div>
+    </header>
+
+    <div class="hero">
+        <div class="hero-left">
+            <h1 id="welcome-text">Welcome to our digital library</h1>
+            <h2><p id="tagline-text">Unlock a World of Knowledge.</p></h2>
+            <div class="btn-container">
+                <button id="btn" class="btn" onclick="location.href='login.html'">Get Started</button>
+            </div>
+        </div>
+        <div class="hero-right">
+            <img src="images/library_cover.jpg" alt="library cover image">
+        </div>
+    </div>
+
+    <script src="js/language.js"></script>
+</body>
+</html>

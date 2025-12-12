@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Ikra Library</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+    <header class="dashboard-header">
+        <div class="header-top">
+            <div class="logo">
+                <h1>Ikra</h1>
+            </div>
+            <div class="user-section">
+                <span id="user-name">Welcome, User</span>
+                <button class="logout-btn" onclick="logout()">Logout</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="hero-section">
+        <div class="hero-overlay">
+            <h1>Welcome to Ikra Library</h1>
+            <p>Explore a world of knowledge</p>
+        </div>
+        <img src="images/library_cover.jpg" alt="Library Cover Photo" class="cover-photo">
+    </div>
+
+    <h2 class="section-title">Browse Categories</h2>
+
+    <div class="cards-container">
+        <div class="cards">
+
+            <div class="card">
+                <img src="images/bangla.jpg" alt="Bangla Sahitto">
+                <h3>Bangla Literature</h3>
+                <button onclick="location.href='category.html?cat=bangla'" class="card-btn">Explore</button>
+                <p>Explore the rich history of novels, poetry, and stories in Bengali literature.</p>
+            </div>
+
+            <div class="card">
+                <img src="images/islamic.jpg" alt="Islamic Corner">
+                <h3>Islamic Corner</h3>
+                <button onclick="location.href='category.html?cat=islamic'" class="card-btn">Explore</button>
+                <p>Read Al-Quran, Hadith, Islamic history, and life of Prophets.</p>
+            </div>
+
+            <div class="card">
+                <img src="images/english.jpg" alt="English Literature">
+                <h3>English Literature</h3>
+                <button onclick="location.href='category.html?cat=english'" class="card-btn">Explore</button>
+                <p>Discover classics, fiction, non-fiction, and academic books in English.</p>
+            </div>
+
+            <div class="card">
+                <img src="images/kids.jpg" alt="Kids Zone">
+                <h3>Kids Zone</h3>
+                <button onclick="location.href='category.html?cat=kids'" class="card-btn">Explore</button>
+                <p>Fun stories, rhymes, and educational books for children.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2025 Ikra Digital Library | Increase your knowledge with us</p>
+    </div>
+
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Ikra Library</title>
+    <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+    <header>
+        <div class="nav">
+            <div class="logo">
+                <h1><i>Ikra</i></h1>
+            </div>
+            <div class="links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="page-container">
+        <h1>Contact Us</h1>
+
+        <section class="content">
+            <div class="contact-info">
+                <div class="info-item">
+                    <h3>📧 Email</h3>
+                    <p>support@ikralibrary.com</p>
+                </div>
+                <div class="info-item">
+                    <h3>📱 Phone</h3>
+                    <p>+880-XXX-XXXXXX</p>
+                </div>
+                <div class="info-item">
+                    <h3>📍 Address</h3>
+                    <p>Dhaka, Bangladesh</p>
+                </div>
+            </div>
+
+            <h2>Send us a Message</h2>
+            <form class="contact-form" onsubmit="handleContactForm(event)">
+                <div class="form-group">
+                    <input type="text" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" placeholder="Subject" required>
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </section>
+
+        <a href="index.html" class="back-link">← Back to Home</a>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2025 Ikra Digital Library | Increase your knowledge with us</p>
+    </div>
+
+    <script src="js/contact.js"></script>
+</body>
+</html>
